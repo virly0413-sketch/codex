@@ -5,3 +5,7 @@ client_secret.json
 channel_ids.json
 __pycache__/
 input/*.xlsx
+web_client_secret.json
+remote_data/
+remote_settings.json
+remote.env

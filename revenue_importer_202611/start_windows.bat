@@ -7,7 +7,7 @@ if not exist "%PYTHON_EXE%" (
     py -3 -m venv .venv
     if errorlevel 1 goto fail
 )
-"%PYTHON_EXE%" -c "import openpyxl, googleapiclient, google_auth_oauthlib"
+"%PYTHON_EXE%" -c "import openpyxl, googleapiclient, google_auth_oauthlib, requests"
 if errorlevel 1 (
     "%PYTHON_EXE%" -m pip install -r requirements.txt
     if errorlevel 1 goto fail
