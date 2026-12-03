@@ -1,0 +1,7 @@
+.venv/
+tokens/
+output/
+client_secret.json
+channel_ids.json
+__pycache__/
+input/*.xlsx
